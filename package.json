@@ -1,0 +1,14 @@
+{
+  "name": "horizontal-rectangle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Horizontal Rectangle — brand website. Zero dependencies; src/ is authored, site/ is built.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --serve",
+    "watch": "node tools/build.mjs --watch"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
