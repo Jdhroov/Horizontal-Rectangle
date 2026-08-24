@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Research material, not a site asset: a 146 MB screen recording of
+# emergencemagazine.org. GitHub's hard limit is 100 MB per file and Git LFS is
+# not installed, so it cannot be pushed as-is. To include it later:
+#   brew install git-lfs && git lfs install
+#   git lfs track "*.mov" && git add .gitattributes "reference video.mov"
+reference video.mov

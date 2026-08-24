@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programmes — Horizontal Rectangle</title>
+<meta name="description" content="Three subscription lengths. Two mailings a month, posted to you, for three months, six months or a year.">
+<meta name="theme-color" content="#0A0E10">
+
+<meta property="og:site_name" content="Horizontal Rectangle">
+<meta property="og:title" content="Programmes — Horizontal Rectangle">
+<meta property="og:description" content="Three subscription lengths. Two mailings a month, posted to you, for three months, six months or a year.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./assets/media/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+
+<!-- Typography: grotesk over serif, per the Emergence Magazine structure in
+     spec 13.4. GT America and Bradford are paid licences; these are the
+     licence-free stand-ins. Swap the first family in each stack in hr.css
+     once the real licences are bought — nothing else needs to change. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Courier+Prime:wght@400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./assets/css/hr.css">
+
+<!-- ▭ You are reading the source. That is exactly the kind of attention this
+     whole product is built for. There is something in the console for you. -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="lockup" href="./index.html" aria-label="Horizontal Rectangle — home">
+      <span class="lockup__mark" aria-hidden="true"></span>
+      <span class="lockup__text">
+        <span class="lockup__name">Horizontal Rectangle</span>
+        <!-- Locked tagline, spec 12.1. It travels with the mark, everywhere. -->
+        <span class="lockup__tag">Knowledge in peace.</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+
+    <nav class="nav" id="nav" data-open="false" aria-label="Primary">
+      <a href="./how-it-works.html" data-nav="how">How it works</a>
+      <a href="./programmes.html" data-nav="programmes" aria-current="page">Programmes</a>
+      <a href="./daily-world.html" data-nav="daily">Daily World</a>
+      <a href="./about.html" data-nav="about">About</a>
+      <a class="btn" href="./programmes.html">Start in peace <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+
+
+<main id="main">
+<section class="pagehead">
+  <div class="wrap">
+    <p class="label">Programmes</p>
+    <h1>Three lengths. The same two mailings a month.</h1>
+    <p class="lede">
+      What you are paying for is distribution — the choosing, the making and the
+      arriving. Pick the length by how long you are willing to give it, not by
+      how much you want.
+    </p>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="cols cols--3">
+      <article class="plan" data-reveal>
+        <div>
+          <h3>Three months</h3>
+          <p class="plan__price tbc" title="Pricing to be set">₹—<small>Six mailings · billed once</small></p>
+        </div>
+        <ul>
+          <li>Three postcards</li>
+          <li>Three collected pieces</li>
+          <li>Daily World access</li>
+          <li>Long enough to know whether it is for you</li>
+        </ul>
+        <a class="btn btn--ghost" href="./contact.html">Start in peace</a>
+      </article>
+
+      <article class="plan plan--featured" data-reveal>
+        <div>
+          <p class="plan__flag">Most people choose this</p>
+          <h3>Six months</h3>
+          <p class="plan__price tbc" title="Pricing to be set">₹—<small>Twelve mailings · billed once</small></p>
+        </div>
+        <ul>
+          <li>Six postcards</li>
+          <li>Six collected pieces</li>
+          <li>Daily World access</li>
+          <li>The point at which the shelf starts looking like something</li>
+        </ul>
+        <a class="btn" href="./contact.html">Start in peace <span class="btn__arrow" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="plan" data-reveal>
+        <div>
+          <h3>One year</h3>
+          <p class="plan__price tbc" title="Pricing to be set">₹—<small>Twenty-four mailings · billed once</small></p>
+        </div>
+        <ul>
+          <li>Twelve postcards</li>
+          <li>Twelve collected pieces</li>
+          <li>Daily World access</li>
+          <li>A complete set, in order, numbered</li>
+        </ul>
+        <a class="btn btn--ghost" href="./contact.html">Start in peace</a>
+      </article>
+    </div>
+
+    <p class="form-note u-mt-7 tbc" title="Pricing, currency, taxes and payment provider to be confirmed">
+      Prices, currency, taxes and the payment provider are to be confirmed.
+      Checkout is not connected yet — these buttons currently go to the contact
+      page.
+    </p>
+  </div>
+</section>
+
+
+<section class="band band--sunk">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <p class="label">What every programme includes</p>
+      <div>
+        <ul class="claims">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <p>A postcard, mid-month.</p>
+              <p class="claims__gloss">One subject, written to you by name, with two QR codes for going further and something hidden in it.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <p>A collected piece, monthly.</p>
+              <p class="claims__gloss">An object that has to be assembled, unfolded or played with before it makes sense. Numbered, and part of a series.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <p>Daily World.</p>
+              <p class="claims__gloss">One square a day between the mailings. A minute, then finished.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div>
+              <p>Replacement if it does not arrive.</p>
+              <p class="claims__gloss">Post goes wrong sometimes. Tell us and we send another one.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="band band--tight">
+  <div class="wrap">
+    <div class="panel panel--cyan" data-reveal>
+      <div class="row">
+        <p class="label label--cyan">Not ready</p>
+        <div>
+          <h2 style="max-width: 22ch;">Then start with the writing, and nothing else.</h2>
+          <p class="u-mt-6" style="max-width: 32em;">
+            One subject, told the way a mailing tells it, sent by email. No
+            sequence afterwards.
+          </p>
+          <form class="field u-mt-7" data-capture="sample-programmes" novalidate>
+            <label class="visually-hidden" for="prog-email">Email address</label>
+            <input id="prog-email" name="email" type="email" placeholder="you@somewhere.com" required autocomplete="email">
+            <button class="btn" type="submit">Send it <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </form>
+          <p class="form-status" data-status></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <h2 class="grotesk" style="font-size: var(--t-md); max-width: 18ch;">
+          One letter a month about what we are making. No offers in it.
+        </h2>
+        <form class="field u-mt-6" data-capture="footer" novalidate>
+          <label class="visually-hidden" for="footer-email">Email address</label>
+          <input id="footer-email" name="email" type="email" placeholder="you@somewhere.com" required autocomplete="email">
+          <button class="btn" type="submit">Join <span class="btn__arrow" aria-hidden="true">→</span></button>
+        </form>
+        <p class="form-status" data-status></p>
+        <p class="form-note">Two emails a month at most. Leave whenever you like.</p>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h4>The product</h4>
+          <ul>
+            <li><a href="./how-it-works.html">How it works</a></li>
+            <li><a href="./programmes.html">Programmes</a></li>
+            <li><a href="./daily-world.html">Daily World</a></li>
+            <li><a href="./shipping.html">Shipping &amp; delivery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>The brand</h4>
+          <ul>
+            <li><a href="./about.html">About / Manifesto</a></li>
+            <li><a href="./team.html">The team</a></li>
+            <li><a href="./faq.html">FAQ</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="./legal/terms.html">Terms</a></li>
+            <li><a href="./legal/privacy.html">Privacy</a></li>
+            <li><a href="./legal/accessibility.html">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Horizontal Rectangle</span>
+      <span>Knowledge in peace.</span>
+      <!-- Egg two. It looks like a divider. It is not a divider. -->
+      <span><span class="egg-mark" data-egg-mark role="button" tabindex="0" aria-label="A rectangle"></span></span>
+    </div>
+  </div>
+</footer>
+
+
+<div class="egg" data-egg aria-live="polite" role="status"></div>
+<script src="./assets/js/hr.js" defer></script>
+</body>
+</html>

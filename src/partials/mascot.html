@@ -1,0 +1,35 @@
+<!-- Modular mascot, spec 11.3. One hollow rectangle; the parts arrive and
+     leave around it. Click or press Enter to change it. -->
+<svg class="mascot" data-mascot data-form="rect" viewBox="0 0 240 240"
+     role="button" tabindex="0" aria-label="The Horizontal Rectangle mark. Activate to change its form.">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- antenna -->
+    <g data-part="antenna" stroke="var(--cyan)" stroke-width="3">
+      <line x1="120" y1="78" x2="120" y2="46"/>
+      <circle cx="120" cy="39" r="6"/>
+    </g>
+
+    <!-- body: always present, never redrawn -->
+    <rect class="mascot__body" x="40" y="78" width="160" height="84" rx="2"
+          stroke="var(--gold)" stroke-width="3"/>
+
+    <!-- eyes -->
+    <g data-part="eyes" stroke="var(--cyan)" stroke-width="3">
+      <circle cx="96" cy="116" r="9"/>
+      <circle cx="146" cy="116" r="9"/>
+      <line x1="112" y1="140" x2="132" y2="140"/>
+    </g>
+
+    <!-- wheels -->
+    <g data-part="wheels" stroke="var(--cyan)" stroke-width="3">
+      <circle cx="82" cy="168" r="17"/>
+      <circle cx="158" cy="168" r="17"/>
+    </g>
+
+    <!-- panes -->
+    <g data-part="panes" stroke="var(--cyan)" stroke-width="2">
+      <line x1="120" y1="78" x2="120" y2="162"/>
+      <line x1="40" y1="120" x2="200" y2="120"/>
+    </g>
+  </g>
+</svg>

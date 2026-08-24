@@ -1,0 +1,351 @@
+<!--meta
+title: Horizontal Rectangle — Learn in peace.
+description: A physical subscription about technology. Two mailings a month, posted to you. Nothing to scroll, nothing to catch up on.
+nav: home
+-->
+
+<!-- 01 · HERO — spec 12, 13.1. Nothing is sold here. One line, one CTA. -->
+<section class="hero">
+  <div class="hero__media" aria-hidden="true">
+    <img src="{{base}}assets/media/hero-poster.jpg" alt="" width="702" height="396">
+    <video src="{{base}}assets/media/hero.mp4"
+           poster="{{base}}assets/media/hero-poster.jpg"
+           autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+    <img class="hero__motion" alt="" data-frames="{{base}}assets/media/hero-frames/" src="{{base}}assets/media/hero-poster.jpg">
+  </div>
+  <div class="hero__scrim" aria-hidden="true"></div>
+
+  <p class="hero__meta">
+    A physical subscription<br>
+    Two mailings a month<br>
+    Nothing to scroll
+  </p>
+
+  <div class="wrap hero__inner">
+    <h1 class="hero__line">Learn in peace.</h1>
+
+    <!-- Hero subline — spec 15.7 lists this as awaiting founder approval. -->
+    <p class="hero__sub">
+      Twice a month, one thing about technology arrives in the post.
+    </p>
+
+    <div class="hero__cta">
+      <a class="btn" href="{{base}}how-it-works.html">How it works <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </div>
+
+    <p class="hero__scroll"><span>Read on</span></p>
+  </div>
+</section>
+
+
+<!-- 02 · THE PROBLEM, STATED ONCE — spec 3.1, 9.1. Three lines. Nothing else. -->
+<section class="band">
+  <div class="wrap">
+    <p class="label" data-reveal>01 — The problem, stated once</p>
+    <p class="statement statement--stack u-mt-7" data-reveal>
+      <span>Technology reaches you as alarm.</span>
+      <span>Most of it will never touch your life.</span>
+      <span>And none of it stays.</span>
+    </p>
+  </div>
+</section>
+
+
+<!-- 03 · HOW IT WORKS — spec 2. A colour field, because the objects are not
+     shown (no-reveal rule, 13.1) and the site still needs to be looked at. -->
+<section class="panel-full panel-full--short panel-full--field">
+  <div class="panel-full__media" aria-hidden="true"><div class="field-grad"></div></div>
+  <div class="panel-full__scrim panel-full__scrim--field" aria-hidden="true"></div>
+  <p class="panel-full__corner">Mid-month · postcard<br>Month end · collected piece</p>
+  <div class="wrap panel-full__inner">
+    <span class="chip">02 — How it works</span>
+    <h2 class="panel-full__title">Two things arrive each month, two weeks apart.</h2>
+    <p class="panel-full__note">A rhythm you do not have to keep up with, because it keeps itself.</p>
+  </div>
+</section>
+
+<section class="band band--sunk">
+  <div class="wrap">
+    <div class="cols cols--2">
+      <article class="mailing" data-reveal>
+        <p class="mailing__when">Mid-month · the lighter one</p>
+        <h3>The Postcard</h3>
+        <p class="small">One invention, written to you by name. Four minutes. Kept for years.</p>
+      </article>
+
+      <article class="mailing" data-reveal>
+        <p class="mailing__when">Monthly · the flagship</p>
+        <h3>The Collected Piece</h3>
+        <p class="small">Not an article. An object that has to be built before it makes sense.</p>
+      </article>
+    </div>
+
+    <!-- The month, drawn. Two marks on a line. -->
+    <div class="cadence" data-reveal aria-hidden="true">
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span>
+      <span class="cadence__day cadence__day--mark"><span>Postcard</span></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day"></span><span class="cadence__day"></span><span class="cadence__day"></span>
+      <span class="cadence__day cadence__day--mark"><span>Collected piece</span></span>
+    </div>
+
+    <p class="u-mt-8" data-reveal>
+      <a class="more" href="{{base}}how-it-works.html">The full rhythm <span aria-hidden="true">→</span></a>
+    </p>
+  </div>
+</section>
+
+
+<!-- 04 · HOW IT BUILDS — spec 3.3, 8 -->
+<section class="band">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <p class="label">03 — How it builds</p>
+      <h2 class="section-title">Nothing here works in a week.</h2>
+    </div>
+
+    <div class="cols cols--3 u-mt-8">
+      <article class="stage" data-reveal>
+        <p class="stage__n">3<sup>months</sup></p>
+        <h3>Six pieces in.</h3>
+        <p>You can follow the conversation without nodding along.</p>
+      </article>
+      <article class="stage" data-reveal>
+        <p class="stage__n">6<sup>months</sup></p>
+        <h3>Twelve pieces in.</h3>
+        <p>You see the shape of hype before the headline finishes.</p>
+      </article>
+      <article class="stage" data-reveal>
+        <p class="stage__n">12<sup>months</sup></p>
+        <h3>A shelf of them.</h3>
+        <p>Twenty-four objects, and you are the person others ask.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- 05 · WHY PHYSICAL — spec 3.2, 9.1. Full-bleed video band. -->
+<section class="panel-full">
+  <div class="panel-full__media" aria-hidden="true">
+    <video src="{{base}}assets/media/hero.mp4"
+           poster="{{base}}assets/media/hero-poster.jpg"
+           autoplay muted loop playsinline preload="none" disablepictureinpicture></video>
+    <img class="panel-full__motion" alt="" data-frames="{{base}}assets/media/hero-frames/" src="{{base}}assets/media/hero-poster.jpg">
+  </div>
+  <div class="panel-full__scrim" aria-hidden="true"></div>
+  <p class="panel-full__corner">No ads<br>No algorithm<br>No notifications</p>
+  <div class="wrap panel-full__inner">
+    <span class="chip">04 — Why physical</span>
+    <h2 class="panel-full__title">You cannot be interrupted by a postcard.</h2>
+    <p class="panel-full__note">
+      It has no next item and no reason to keep you. It waits until you are
+      ready, and then it is yours to point at.
+    </p>
+  </div>
+</section>
+
+
+<!-- 06 · ONE SURPRISING THING — spec 13.1 #7, 6.3. Full-bleed, corner text. -->
+<section class="panel-full panel-full--tall">
+  <div class="panel-full__media">
+    <img src="{{base}}assets/media/rivera-man-controller.jpg"
+         alt="Diego Rivera's mural Man, Controller of the Universe: a worker at the centre of a great machine, flanked by crossed elliptical lenses showing microscopic and cosmic worlds."
+         width="1200" height="501" loading="lazy">
+  </div>
+  <div class="panel-full__scrim" aria-hidden="true"></div>
+  <p class="panel-full__corner">Rivera, 1934<br>Palacio de Bellas Artes</p>
+  <div class="wrap panel-full__inner">
+    <span class="chip chip--gold">05 — One surprising thing</span>
+    <h2 class="panel-full__title">The most famous painting about the future of technology was destroyed by the people who paid for it.</h2>
+    <p class="panel-full__note">
+      Rockefeller Center commissioned it, then found Lenin in the crowd. Rivera
+      refused to paint him out, and in 1934 the wall was chipped to dust. He
+      repainted the whole thing in Mexico City from memory.
+    </p>
+  </div>
+</section>
+
+
+<!-- 07 · DAILY WORLD — spec 5 -->
+<section class="band band--sunk">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <div>
+        <p class="label">06 — Daily World</p>
+        <!-- The mark, doing its job as the motion vehicle (spec 11.3, 13.3). -->
+        {{> mascot}}
+        <p class="mascot__caption">A rectangle.</p>
+      </div>
+      <div>
+        <h2 class="section-title">One square a day, then it is finished.</h2>
+
+        <div class="u-mt-7">
+          <div class="week" data-week>
+            <button class="dw-tile" data-state="done" type="button" disabled aria-label="Monday, completed">M</button>
+            <button class="dw-tile" data-state="done" type="button" disabled aria-label="Tuesday, completed">T</button>
+            <button class="dw-tile" data-state="done" type="button" disabled aria-label="Wednesday, completed">W</button>
+            <button class="dw-tile" data-state="today" type="button" aria-label="Today — reveal">T</button>
+            <button class="dw-tile" type="button" disabled aria-label="Friday, not yet">F</button>
+            <button class="dw-tile" type="button" disabled aria-label="Saturday, not yet">S</button>
+            <button class="dw-tile" type="button" disabled aria-label="Sunday, not yet">S</button>
+          </div>
+
+          <div class="dw-reveal" data-week-reveal hidden>
+            <p>
+              <strong>Today:</strong> the first message sent over the internet's
+              ancestor was meant to say <em>LOGIN</em>. The system crashed after
+              two letters. The first word between two computers was <em>LO</em>.
+            </p>
+          </div>
+          <p class="form-note">A sketch of the mechanic. The real Daily World is in development.</p>
+        </div>
+
+        <p class="u-mt-6"><a class="more" href="{{base}}daily-world.html">About Daily World <span aria-hidden="true">→</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- 08 · WHO MAKES IT — spec 4.5, 6.5, 9.2 -->
+<section class="band">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <p class="label">07 — Who makes it</p>
+      <div>
+        <h2 class="section-title">Two nineteen-year-olds, and the people who check their work.</h2>
+        <p class="u-mt-6" style="max-width: 30em;">
+          You should ask who is behind this. Every piece is made by hand before it
+          is made at scale, and read by someone who is not us before it is printed.
+        </p>
+      </div>
+    </div>
+
+    <div class="cols cols--3 u-mt-8">
+      <article class="person" data-reveal>
+        <p class="person__role">Co-founder</p>
+        <h3 class="tbc" title="Founder name to be supplied">Founder one</h3>
+        <p class="tbc" title="Biography to be supplied">Writes the mailings.</p>
+      </article>
+      <article class="person" data-reveal>
+        <p class="person__role">Co-founder</p>
+        <h3 class="tbc" title="Founder name to be supplied">Founder two</h3>
+        <p class="tbc" title="Biography to be supplied">Designs and makes the pieces.</p>
+      </article>
+      <article class="person" data-reveal>
+        <p class="person__role">Advisors &amp; educators</p>
+        <h3>Read before it is posted</h3>
+        <p>Cambridge, Harvard Business School, Kellogg.</p>
+      </article>
+    </div>
+
+    <p class="u-mt-7" data-reveal>
+      <a class="more" href="{{base}}team.html">Who makes it <span aria-hidden="true">→</span></a>
+    </p>
+  </div>
+</section>
+
+
+<!-- 09 · FREE ENTRY POINT — spec 9.3. Colour field, minimal copy. -->
+<section class="panel-full panel-full--short panel-full--field">
+  <div class="panel-full__media" aria-hidden="true"><div class="field-grad field-grad--reverse"></div></div>
+  <div class="panel-full__scrim panel-full__scrim--field" aria-hidden="true"></div>
+  <div class="wrap panel-full__inner">
+    <span class="chip">08 — Start with nothing at stake</span>
+    <h2 class="panel-full__title">One postcard's worth of writing, by email.</h2>
+    <form class="field" data-capture="sample" novalidate>
+      <label class="visually-hidden" for="sample-email">Email address</label>
+      <input id="sample-email" name="email" type="email" placeholder="you@somewhere.com" required autocomplete="email">
+      <button class="btn" type="submit">Send it <span class="btn__arrow" aria-hidden="true">→</span></button>
+    </form>
+    <p class="form-status" data-status></p>
+  </div>
+</section>
+
+
+<!-- 10 · PROGRAMMES — spec 8 -->
+<section class="band">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <p class="label">09 — Programmes</p>
+      <h2 class="section-title">You are paying for distribution, not for information.</h2>
+    </div>
+
+    <div class="cols cols--3 u-mt-8">
+      <article class="plan" data-reveal>
+        <div>
+          <h3>Three months</h3>
+          <p class="plan__price"><span class="tbc" title="Pricing to be set">₹—</span><small>Six mailings</small></p>
+        </div>
+        <ul>
+          <li>Three postcards, three pieces</li>
+          <li>Daily World</li>
+        </ul>
+        <a class="btn btn--ghost" href="{{base}}programmes.html">Start in peace</a>
+      </article>
+
+      <article class="plan plan--featured" data-reveal>
+        <div>
+          <p class="plan__flag">Most people choose this</p>
+          <h3>Six months</h3>
+          <p class="plan__price"><span class="tbc" title="Pricing to be set">₹—</span><small>Twelve mailings</small></p>
+        </div>
+        <ul>
+          <li>Six postcards, six pieces</li>
+          <li>Daily World</li>
+        </ul>
+        <a class="btn" href="{{base}}programmes.html">Start in peace <span class="btn__arrow" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="plan" data-reveal>
+        <div>
+          <h3>One year</h3>
+          <p class="plan__price"><span class="tbc" title="Pricing to be set">₹—</span><small>Twenty-four mailings</small></p>
+        </div>
+        <ul>
+          <li>Twelve postcards, twelve pieces</li>
+          <li>A complete set, numbered</li>
+        </ul>
+        <a class="btn btn--ghost" href="{{base}}programmes.html">Start in peace</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- 11 · FAQ -->
+<section class="band band--sunk">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <p class="label">10 — Questions</p>
+      <div class="faq">
+        <details>
+          <summary>Is this a magazine?</summary>
+          <div><p>No. A magazine covers a period. We cover one thing at a time, and half of what we send is not made of sentences.</p></div>
+        </details>
+        <details>
+          <summary>Do I need to know about technology?</summary>
+          <div><p>No, and you do not need to be interested in it yet either.</p></div>
+        </details>
+        <details>
+          <summary>Why won't you show me what I'm buying?</summary>
+          <div><p>Because the first delivery is the only first delivery you get. It costs us conversions, and we have decided to pay that.</p></div>
+        </details>
+        <details>
+          <summary>What if it does not arrive?</summary>
+          <div><p>We replace it. Post goes wrong; that is a fact of physical distribution rather than an argument.</p></div>
+        </details>
+      </div>
+
+      <p class="u-mt-7"><a class="more" href="{{base}}faq.html">All questions <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>

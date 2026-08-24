@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Horizontal Rectangle</title>
+<meta name="description" content="Write to us about a subscription, a delivery, a correction, or something you found hidden.">
+<meta name="theme-color" content="#0A0E10">
+
+<meta property="og:site_name" content="Horizontal Rectangle">
+<meta property="og:title" content="Contact — Horizontal Rectangle">
+<meta property="og:description" content="Write to us about a subscription, a delivery, a correction, or something you found hidden.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./assets/media/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+
+<!-- Typography: grotesk over serif, per the Emergence Magazine structure in
+     spec 13.4. GT America and Bradford are paid licences; these are the
+     licence-free stand-ins. Swap the first family in each stack in hr.css
+     once the real licences are bought — nothing else needs to change. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Courier+Prime:wght@400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./assets/css/hr.css">
+
+<!-- ▭ You are reading the source. That is exactly the kind of attention this
+     whole product is built for. There is something in the console for you. -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="lockup" href="./index.html" aria-label="Horizontal Rectangle — home">
+      <span class="lockup__mark" aria-hidden="true"></span>
+      <span class="lockup__text">
+        <span class="lockup__name">Horizontal Rectangle</span>
+        <!-- Locked tagline, spec 12.1. It travels with the mark, everywhere. -->
+        <span class="lockup__tag">Knowledge in peace.</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+
+    <nav class="nav" id="nav" data-open="false" aria-label="Primary">
+      <a href="./how-it-works.html" data-nav="how">How it works</a>
+      <a href="./programmes.html" data-nav="programmes">Programmes</a>
+      <a href="./daily-world.html" data-nav="daily">Daily World</a>
+      <a href="./about.html" data-nav="about">About</a>
+      <a class="btn" href="./programmes.html">Start in peace <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </div>
+</header>
+
+
+<main id="main">
+<section class="pagehead">
+  <div class="wrap">
+    <p class="label">Contact</p>
+    <h1>Write to us.</h1>
+    <p class="lede">
+      Two people read this. Replies take a day or two, and they come from one of
+      us rather than from a system.
+    </p>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <p class="label">Send a message</p>
+      <div>
+        <form class="form" data-capture="contact" novalidate>
+          <label>
+            Your name
+            <input name="name" type="text" autocomplete="name" required>
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>
+            What is this about?
+            <textarea name="message" required></textarea>
+          </label>
+          <div>
+            <button class="btn" type="submit">Send <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-status" data-status></p>
+        </form>
+      </div>
+    </div>
+
+    <hr class="rule u-mt-8">
+
+    <div class="cols cols--3 u-mt-8">
+      <div class="person" data-reveal>
+        <p class="person__role">Subscriptions &amp; delivery</p>
+        <p class="mono tbc" title="Address to be confirmed">hello@horizontalrectangle.com</p>
+      </div>
+      <div class="person" data-reveal>
+        <p class="person__role">Corrections</p>
+        <p class="small">Found something wrong in a mailing? Tell us. Corrections are printed in the next one, not quietly fixed.</p>
+      </div>
+      <div class="person" data-reveal>
+        <p class="person__role">Press &amp; partnerships</p>
+        <p class="mono tbc" title="Address to be confirmed">press@horizontalrectangle.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <h2 class="grotesk" style="font-size: var(--t-md); max-width: 18ch;">
+          One letter a month about what we are making. No offers in it.
+        </h2>
+        <form class="field u-mt-6" data-capture="footer" novalidate>
+          <label class="visually-hidden" for="footer-email">Email address</label>
+          <input id="footer-email" name="email" type="email" placeholder="you@somewhere.com" required autocomplete="email">
+          <button class="btn" type="submit">Join <span class="btn__arrow" aria-hidden="true">→</span></button>
+        </form>
+        <p class="form-status" data-status></p>
+        <p class="form-note">Two emails a month at most. Leave whenever you like.</p>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h4>The product</h4>
+          <ul>
+            <li><a href="./how-it-works.html">How it works</a></li>
+            <li><a href="./programmes.html">Programmes</a></li>
+            <li><a href="./daily-world.html">Daily World</a></li>
+            <li><a href="./shipping.html">Shipping &amp; delivery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>The brand</h4>
+          <ul>
+            <li><a href="./about.html">About / Manifesto</a></li>
+            <li><a href="./team.html">The team</a></li>
+            <li><a href="./faq.html">FAQ</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="./legal/terms.html">Terms</a></li>
+            <li><a href="./legal/privacy.html">Privacy</a></li>
+            <li><a href="./legal/accessibility.html">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__base">
+      <span>© <span data-year>2026</span> Horizontal Rectangle</span>
+      <span>Knowledge in peace.</span>
+      <!-- Egg two. It looks like a divider. It is not a divider. -->
+      <span><span class="egg-mark" data-egg-mark role="button" tabindex="0" aria-label="A rectangle"></span></span>
+    </div>
+  </div>
+</footer>
+
+
+<div class="egg" data-egg aria-live="polite" role="status"></div>
+<script src="./assets/js/hr.js" defer></script>
+</body>
+</html>

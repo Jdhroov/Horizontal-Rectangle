@@ -1,0 +1,62 @@
+<!--meta
+title: Contact — Horizontal Rectangle
+description: Write to us about a subscription, a delivery, a correction, or something you found hidden.
+nav: contact
+-->
+
+<section class="pagehead">
+  <div class="wrap">
+    <p class="label">Contact</p>
+    <h1>Write to us.</h1>
+    <p class="lede">
+      Two people read this. Replies take a day or two, and they come from one of
+      us rather than from a system.
+    </p>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="row" data-reveal>
+      <p class="label">Send a message</p>
+      <div>
+        <form class="form" data-capture="contact" novalidate>
+          <label>
+            Your name
+            <input name="name" type="text" autocomplete="name" required>
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>
+            What is this about?
+            <textarea name="message" required></textarea>
+          </label>
+          <div>
+            <button class="btn" type="submit">Send <span class="btn__arrow" aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-status" data-status></p>
+        </form>
+      </div>
+    </div>
+
+    <hr class="rule u-mt-8">
+
+    <div class="cols cols--3 u-mt-8">
+      <div class="person" data-reveal>
+        <p class="person__role">Subscriptions &amp; delivery</p>
+        <p class="mono tbc" title="Address to be confirmed">hello@horizontalrectangle.com</p>
+      </div>
+      <div class="person" data-reveal>
+        <p class="person__role">Corrections</p>
+        <p class="small">Found something wrong in a mailing? Tell us. Corrections are printed in the next one, not quietly fixed.</p>
+      </div>
+      <div class="person" data-reveal>
+        <p class="person__role">Press &amp; partnerships</p>
+        <p class="mono tbc" title="Address to be confirmed">press@horizontalrectangle.com</p>
+      </div>
+    </div>
+  </div>
+</section>

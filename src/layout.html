@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#0A0E10">
+
+<meta property="og:site_name" content="Horizontal Rectangle">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{base}}assets/media/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="{{base}}assets/img/favicon.svg" type="image/svg+xml">
+
+<!-- Typography: grotesk over serif, per the Emergence Magazine structure in
+     spec 13.4. GT America and Bradford are paid licences; these are the
+     licence-free stand-ins. Swap the first family in each stack in hr.css
+     once the real licences are bought — nothing else needs to change. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Courier+Prime:wght@400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{base}}assets/css/hr.css">
+
+<!-- ▭ You are reading the source. That is exactly the kind of attention this
+     whole product is built for. There is something in the console for you. -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+{{> header}}
+
+<main id="main">
+{{content}}
+</main>
+
+{{> footer}}
+
+<div class="egg" data-egg aria-live="polite" role="status"></div>
+<script src="{{base}}assets/js/hr.js" defer></script>
+</body>
+</html>
